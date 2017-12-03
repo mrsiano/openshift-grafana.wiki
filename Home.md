@@ -1,5 +1,6 @@
 Welcome to the grafana-ocp wiki!
-
+[WIP...]
+detailed page - coming soon.
 
 this is patched grafana the let you use grafana with prometheus to generate nice dashboard for openshift.
 
